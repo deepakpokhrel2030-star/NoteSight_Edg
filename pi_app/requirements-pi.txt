@@ -1,0 +1,6 @@
+opencv-python
+numpy
+pillow
+tflite-runtime
+adafruit-circuitpython-ssd1306
+adafruit-blinka

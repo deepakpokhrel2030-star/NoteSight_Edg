@@ -1,0 +1,69 @@
+{
+  "BDT_10": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 60.0
+  },
+  "BDT_100": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 81.0
+  },
+  "BDT_1000": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 61.0
+  },
+  "BDT_2": {
+    "precision": 0.08594815825375171,
+    "recall": 1.0,
+    "f1-score": 0.15829145728643215,
+    "support": 63.0
+  },
+  "BDT_20": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 69.0
+  },
+  "BDT_200": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 61.0
+  },
+  "BDT_5": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 96.0
+  },
+  "BDT_50": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 60.0
+  },
+  "BDT_500": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 184.0
+  },
+  "accuracy": 0.08571428571428572,
+  "macro avg": {
+    "precision": 0.009549795361527967,
+    "recall": 0.1111111111111111,
+    "f1-score": 0.017587939698492462,
+    "support": 735.0
+  },
+  "weighted avg": {
+    "precision": 0.007366984993178718,
+    "recall": 0.08571428571428572,
+    "f1-score": 0.013567839195979897,
+    "support": 735.0
+  }
+}

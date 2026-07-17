@@ -1,0 +1,14 @@
+{
+  "model_path": "model_int8.tflite",
+  "labels_path": "labels.txt",
+  "log_path": "results_log.csv",
+  "image_width": 224,
+  "image_height": 224,
+  "brightness_min": 35.0,
+  "brightness_max": 230.0,
+  "blur_min_variance": 70.0,
+  "tier1_threshold": 0.85,
+  "tier2_threshold": 0.60,
+  "camera_warmup_seconds": 1.0,
+  "oled_enabled": true
+}
